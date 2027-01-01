@@ -1,0 +1,11 @@
+dist/
+node_modules/
+coverage/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

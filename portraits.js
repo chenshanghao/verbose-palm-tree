@@ -1,0 +1,46 @@
+'use strict';
+
+// 两排分别是接诊、回答时的关键帧，下标与病例 id 一致。
+const ART = [
+  [
+    'assets/characters/01-idle.webp',
+    'assets/characters/02-idle.webp',
+    'assets/characters/03-idle.webp',
+    'assets/characters/04-idle.webp',
+    'assets/characters/05-idle.webp',
+    'assets/characters/06-idle.webp',
+    'assets/characters/07-idle.webp',
+    'assets/characters/08-idle.webp',
+    'assets/characters/09-idle.webp',
+    'assets/characters/10-idle.webp',
+    'assets/characters/11-idle.webp',
+    'assets/characters/12-idle.webp',
+    'assets/characters/13-idle.webp',
+    'assets/characters/14-idle.webp',
+    'assets/characters/15-idle.webp',
+    'assets/characters/16-idle.webp',
+    'assets/characters/17-idle.webp',
+    'assets/characters/18-idle.webp',
+  ],
+  [
+    'assets/characters/01-reply.webp',
+    'assets/characters/02-reply.webp',
+    'assets/characters/03-reply.webp',
+    'assets/characters/04-reply.webp',
+    'assets/characters/05-reply.webp',
+    'assets/characters/06-reply.webp',
+    'assets/characters/07-reply.webp',
+    'assets/characters/08-reply.webp',
+    'assets/characters/09-reply.webp',
+    'assets/characters/10-reply.webp',
+    'assets/characters/11-reply.webp',
+    'assets/characters/12-reply.webp',
+    'assets/characters/13-reply.webp',
+    'assets/characters/14-reply.webp',
+    'assets/characters/15-reply.webp',
+    'assets/characters/16-reply.webp',
+    'assets/characters/17-reply.webp',
+    'assets/characters/18-reply.webp',
+  ],
+];
+const DOCTOR = 'assets/characters/doctor.webp';

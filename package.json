@@ -1,0 +1,9 @@
+{
+  "name": "linjing-clinic",
+  "private": true,
+  "description": "临境医训 · 成人模拟诊室",
+  "scripts": {
+    "test": "node --test tests/clinic.test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
